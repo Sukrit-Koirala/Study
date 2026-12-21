@@ -1,0 +1,43 @@
+{
+  "n_ds": 381127,
+  "n_clusters": 3811,
+  "seed": 42,
+  "n_perm": 199,
+  "n_sampled_clusters": 68,
+  "sampling_coverage": {
+    "n_eligible": 3811,
+    "n_occupied_cells": 150,
+    "n_total_possible_cells": 243,
+    "n_cells_kept": 60,
+    "n_sampled": 60,
+    "axes": [
+      "n_j",
+      "entropy",
+      "obs_frac_ge_2",
+      "rms_dispersion",
+      "traffic_top20_val"
+    ],
+    "n_bins_per_axis": 3,
+    "cell_keep_prob": 0.4
+  },
+  "census": {
+    "n_clusters_total": 3811,
+    "n_clusters_nonempty": 3811,
+    "total_observations": 381127,
+    "total_distinct_labels_summed_across_clusters": 230649,
+    "total_singleton_token_labels": 192338,
+    "total_repeated_ge2_labels": 38311,
+    "observation_coverage_of_repeated_ge2_labels": 188789,
+    "observation_coverage_estimate_ge8": 93554.0,
+    "mean_population": 100.00708475465757,
+    "mean_entropy": 3.3317288006431482,
+    "mean_rms_dispersion": 15.835066868680688
+  },
+  "c1_centroids_sha256": "e7adc93629e102ad7dc16fee9b1c0b1a29be599c44e1f5e42fedbf514d96957e",
+  "c1_assignment_sha256": "9dae0c746a8f89dc6f6a3e96b4e0cead73d00965f474d7c3795bdffe6767f13e",
+  "synthetic_checks_passed": 29,
+  "synthetic_checks_total": 29,
+  "elapsed_seconds": 22.761000741971657,
+  "mode": "real_approved",
+  "is_real_cache": true
+}
