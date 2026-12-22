@@ -1,0 +1,6 @@
+var_a,var_b,scope,pearson_r,spearman_r,n
+R_C,mean_tv,method_B_val,0.34228468159327596,0.34676573426573426,65
+nn_frac_same_closer,mean_tv,method_B_val,-0.4142782324723774,-0.2753201929517251,65
+normalized_contrast,mean_tv,method_B_val,-0.3734494519650424,-0.34409965034965034,65
+frac_stable_multimodal,d2_improvement_over_B,descriptive_vs_permutation_tiers_kept_separate,,,38
+frac_perm_significant,d2_improvement_over_B,descriptive_vs_permutation_tiers_kept_separate,,,37

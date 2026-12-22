@@ -1,0 +1,16 @@
+{
+  "n_ds": 381127,
+  "n_clusters": 3811,
+  "seed": 42,
+  "n_sampled_clusters": 104,
+  "n_primary_c1l1": 68,
+  "n_secondary_c2_1_only": 36,
+  "fraction_singleton_observations": 0.5224078223670808,
+  "c1_centroids_sha256": "e7adc93629e102ad7dc16fee9b1c0b1a29be599c44e1f5e42fedbf514d96957e",
+  "c1_assignment_sha256": "9dae0c746a8f89dc6f6a3e96b4e0cead73d00965f474d7c3795bdffe6767f13e",
+  "synthetic_checks_passed": 33,
+  "synthetic_checks_total": 33,
+  "elapsed_seconds": 96.00921565300087,
+  "mode": "real_approved",
+  "is_real_cache": true
+}
